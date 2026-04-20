@@ -1,0 +1,6 @@
+{
+  "name": "FlavorFleet",
+  "description": "Ultra-fast food delivery landing page with a modern, high-energy aesthetic.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
